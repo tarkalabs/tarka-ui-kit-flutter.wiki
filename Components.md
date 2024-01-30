@@ -3,7 +3,14 @@
 <img width="395" alt="TUIDraggableCard" src="https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/5b6d25d3-49f7-4c83-8ba2-bdcd582b34ee">
 
 
-**Usage**
+#### Usage
+
+**Parameters**
+
+- `backgroundDark`: To show dark background, uses themes background color.
+- `child`: Widget to be displayed inside `TUIDraggableCard`.
+
+##### Examples
 
 - Without Dark Background
 ```dart
