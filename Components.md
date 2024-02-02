@@ -493,6 +493,46 @@ TUIIconButton(
 
 **Usage**
 
+**Parameters**
+- `enabled`
+- `readOnly`
+- `hintText`
+- `labelText`
+- `errorText`
+- `prefixText`
+- `suffixText`
+- `textAlign`
+- `textAlignVertical`
+- `textCapitalization`
+- `textDirection`
+- `maxLines`
+- `minLines`
+- `expands`
+- `maxLength`
+- `prefixIcon`
+- `prefixIconColor`
+- `suffixIcon`
+- `suffixIconColor`
+- `obscureText`
+- `obscuringCharacter`
+- `controller`
+- `keyboardType`
+- `textInputAction`
+- `onChanged`
+- `onEditingComplete`
+- `onSubmitted`
+- `onTap`
+
+**Example**
+
+```dart
+const TUIInputField(
+    hintText: "Label",
+    labelText: "Hello World",
+    errorText: "Error message goes here.",
+);
+```
+
 ***
 
 ### TUIMediaThumbnail
