@@ -770,7 +770,7 @@ const TUISuccessCheckMark(),
 
 **Example**
 ```dart
-TUIToggleSwitch(
+TUISwitch(
     value: _enable,
     onChanged: (bool val) {
         setState(() {
