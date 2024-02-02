@@ -225,6 +225,21 @@ TUIAvatar(
 
 **Usage**
 
+**Parameters**
+
+- `badgeSize`: Defines the size of the badge.
+- `content`: Text of the badge.
+- `isNumbered`: Is the badge number.
+
+**Example**
+```dart
+TUIBadge(
+    isNumbered: true,
+    content: "1",
+    badgeSize: TUIBadgeSize.xs,
+);
+```
+
 ***
 
 ### TUIBreadCrumb
