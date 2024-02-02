@@ -306,6 +306,22 @@ TUIButton(
 
 **Usage**
 
+**Parameters**
+- `enableMixedState`: Enable mixed state.
+- `state`: Checkbox state.
+- `onChanged`: Callback for checkbox selection state.
+
+**Example**
+
+```dart
+TUICheckBox(
+    enableMixedState: true,
+    onChanged: (state) {
+        print("The tapped index is ${state}");
+    },
+);
+```
+
 ***
 
 ### TUICheckBoxRow
