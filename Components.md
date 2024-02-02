@@ -142,12 +142,27 @@ Scaffold(
 **Usage**
 
 **Parameters**
-- `items`: List of items List<TUIAppBarItem>.
-- `onTap`: Selection changed callback.
-- `currentIndex`: Currently selected index.
-- `showLabels`: Show or hide the label.
+- `title`: Title of the attachment upload widget.
+- `isIconUsed`: Show or hide the icon.
+- `icon`: Icon to be used inside the widget.
+- `image`: Image to be used inside the widget.
+- `description`: Description of the widget.
+- `deleteTapped`: Callback when the delete is tapped.
+- `downloadTapped`: Callback when the download icon is tapped.
 
-
+**Example**
+```dart
+TUIAttachmentUpload(
+    title: "Title",
+    isIconUsed: false,
+    image: TUIImage(
+        imageUrl: "https://images.unsplash.com/photo-1579353977828-2a4eab540b9a",
+        height: TUIMediaThumbnailSize.large.height,
+        width: TUIMediaThumbnailSize.large.width,
+        fit: BoxFit.fill,
+    ),
+)
+```
 
 ***
 
