@@ -328,6 +328,29 @@ TUICheckBox(
 
 **Usage**
 
+**Parameters**
+- `title`: Title of the widget.
+- `description`: Description of the widget.
+- `backgroundDark`: To show dark background, uses themes background color.
+- `enableMixedState`: Enables the mixed state.
+- `state`: State of the widget.
+- `onChanged`: Callback when checkbox selection is changed.
+
+**Example**
+
+```dart
+TUICheckBoxRow(
+    enableMixedState: true,
+    title: "Title",
+    description: "Description",
+    state: TUICheckBoxRowState.checked,
+    onChanged: (state) {
+        print("The tapped index is $state");
+    }
+);
+```
+
+
 ***
 
 ### TUIChip
