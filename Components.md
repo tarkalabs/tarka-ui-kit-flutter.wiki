@@ -539,6 +539,30 @@ const TUIInputField(
 
 **Usage**
 
+**Parameters**
+- `onPressed`: Callback when the thumbnail is tapped.
+- `isSelectable`: Is the media thumbnail selectable.
+- `size`: Size of the media thumbnail. It can be large or regular.
+- `mediaType`: Media type photo, video, document, audio.
+- `customThumbnailImage`: Image for the thumbnail.
+
+**Example**
+```dart
+TUIMediaThumbnail(
+    size: TUIMediaThumbnailSize.large,
+    mediaType: TUIMediaThumbnailType.video,
+    onPressed: () {
+        print("Video thumbnail tapped.");
+    },
+    customThumbnailImage: TUIImage(
+        imageUrl:"https://images.unsplash.com/photo-1579353977828-2a4eab540b9a",
+        height: TUIMediaThumbnailSize.large.height,
+        width: TUIMediaThumbnailSize.large.width,
+        fit: BoxFit.fill,
+    ),
+);
+```
+
 ***
 
 ### TUIMenuItem
