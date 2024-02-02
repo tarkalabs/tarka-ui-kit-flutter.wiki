@@ -100,13 +100,13 @@ TUIAnchor(
 ### TUIAppTopBar
 
 **Usage**
+
 **Parameters**
 - `items`: List of items List<TUIAppBarItem>.
 - `onTap`: Selection changed callback.
 - `currentIndex`: Currently selected index.
 - `showLabels`: Show or hide the label.
 
-**Example**
 **Example**
 ```dart
 Scaffold(
@@ -138,6 +138,14 @@ Scaffold(
 ### TUIAttachmentUpload
 
 **Usage**
+
+**Parameters**
+- `items`: List of items List<TUIAppBarItem>.
+- `onTap`: Selection changed callback.
+- `currentIndex`: Currently selected index.
+- `showLabels`: Show or hide the label.
+
+
 
 ***
 
