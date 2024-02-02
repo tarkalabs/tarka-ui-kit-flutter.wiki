@@ -625,6 +625,28 @@ TUIMobileOverlayHeader(
 
 **Usage**
 
+**Parameters**
+- `title`: Title of the widget.
+- `icon`: Left Icon for the widget.
+- `accessoryView`: Right side widget.
+
+**Example**
+```dart
+TUINavigationRow(
+    title: "hello world, hello world, hello world, hello world, hello world, hello world, hello world, ",
+    icon: FluentIcons.fluent_20_filled,
+    accessoryView: Container(
+        width: 80,
+        height: 60,
+        clipBehavior: Clip.hardEdge,
+        decoration: BoxDecoration(
+            color: Colors.yellow, 
+            borderRadius: BorderRadius.circular(8.0), 
+            ),
+    ),
+);
+```
+
 ***
 
 ### TUIRadioButton
