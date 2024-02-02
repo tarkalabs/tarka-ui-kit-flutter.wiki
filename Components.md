@@ -170,6 +170,55 @@ TUIAttachmentUpload(
 
 **Usage**
 
+**Parameters**
+- `avatarSize`: Defines the size of the avatar.
+- `avatarContent`: Avatar content. This can contain either the icon, image, or text.
+- `textColor`: Text color.
+- `foregroundColor`: Foreground color.
+- `backgroundColor`: Background Color of the widget.
+- `isBadged`: Show or hide the badge.
+
+
+**Example**
+
+**Avatar with text**
+```dart
+TUIAvatar(
+    avatarSize: TUIAvatarSize.xxl,
+    avatarContent: TUIAvatarContent(
+        text: "TUI",
+        type: TUIAvatarContentType.text,
+    ),
+);
+```
+
+**Avatar with Icon and badge**
+
+```dart
+TUIAvatar(
+    avatarSize: TUIAvatarSize.m,
+    avatarContent: TUIAvatarContent(
+        type: TUIAvatarContentType.icon,
+        icon: Symbol.export.value,
+    ),
+    isBadged: true,
+);
+```
+
+**Avatar with Image and badge**
+
+```dart
+TUIAvatar(
+    avatarSize: TUIAvatarSize.xxl,
+    backgroundColor: Colors.grey[200],
+    avatarContent: TUIAvatarContent(
+        type: TUIAvatarContentType.image,
+        image: const TUIImage(imageUrl: "https://avatars.githubusercontent.com/u/8043494?v=4"),
+    ),
+    isBadged: true,
+);
+```
+
 ***
 
 ### TUIBadge
