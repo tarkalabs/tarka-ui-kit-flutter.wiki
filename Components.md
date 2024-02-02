@@ -56,3 +56,194 @@ class MyApp extends StatelessWidget {
   }
 }
 ```
+
+***
+
+### TUIAccordion
+
+**Usage**
+**Parameters**
+
+- `title`: Title of the Accordion.
+- `subtitle`: The text which is displayed in the expanded state.
+
+**Example**
+
+```dart
+const TUIAccordion(
+                title: "Is this an accordion row?",
+                subtitle: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+),
+
+```
+
+***
+
+### TUIAnchor
+
+**Usage**
+
+***
+
+### TUIAppTopBar
+
+**Usage**
+
+***
+
+### TUIAttachmentUpload
+
+**Usage**
+
+***
+
+### TUIAvatar
+
+**Usage**
+
+***
+
+### TUIBadge
+
+**Usage**
+
+***
+
+### TUIBreadCrumb
+
+**Usage**
+
+***
+
+### TUIButton
+
+**Usage**
+
+***
+
+### TUICheckBox
+
+**Usage**
+
+***
+
+### TUICheckBoxRow
+
+**Usage**
+
+***
+
+### TUIChip
+
+**Usage**
+
+***
+
+### TUIDivider
+
+**Usage**
+
+***
+
+### TUIDraggableCard
+
+**Usage**
+
+***
+
+### TUIEmailField
+
+**Usage**
+
+***
+
+### TUIEmailSubjectField
+
+**Usage**
+
+***
+
+### TUIFloatingActionButton
+
+**Usage**
+
+***
+
+### TUIIconButton
+
+**Usage**
+
+***
+
+### TUIInputField
+
+**Usage**
+
+***
+
+### TUIMediaThumbnail
+
+**Usage**
+
+***
+
+### TUIMenuItem
+
+**Usage**
+
+***
+
+### TUIMobileOverlayFooter
+
+**Usage**
+
+***
+
+### TUINavigationRow
+
+**Usage**
+
+***
+
+### TUIRadioButton
+
+**Usage**
+
+***
+
+### TUIRangeSlider
+
+**Usage**
+
+***
+
+### TUISnackBar
+
+**Usage**
+
+***
+
+### TUISlider
+
+**Usage**
+
+***
+
+### TUISuccessCheckMark
+
+**Usage**
+
+***
+
+### TUISwitch
+
+**Usage**
+
+***
+
+### TUITag
+
+**Usage**
+
+***
+
