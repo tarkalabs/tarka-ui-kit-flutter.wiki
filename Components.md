@@ -652,6 +652,18 @@ TUINavigationRow(
 ### TUIRadioButton
 
 **Usage**
+**Parameters**
+- `onPressed`: Callback when the radio button is pressed.
+- `isSelected`: Defines if the Radio Button is selected programatically or not.
+
+**Example**
+```dart
+TUIRadioButton(
+    onPressed: () {
+        print("Anchor tapped");
+    },
+);
+```
 
 ***
 
