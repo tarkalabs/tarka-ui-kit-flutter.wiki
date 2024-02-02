@@ -448,6 +448,23 @@ TUIEmailSubjectField(
 
 **Usage**
 
+**Parameters**
+- `size`: Size of the Floating action button.
+- `iconData`: Icon for the floating action button.
+- `onPressed`: Callback when the floating action button is tapped.
+
+**Example**
+
+```dart
+Scaffold(
+    floatingActionButton: TUIFloatingActionButton(
+    iconData: Symbol.map.value,
+    onPressed: () {},
+    ),
+    body: const Center(child: Text("Example")),
+);
+```
+
 ***
 
 ### TUIIconButton
