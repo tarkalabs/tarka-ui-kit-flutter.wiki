@@ -406,12 +406,42 @@ const TUIDivider(horizontalPadding: TUIDividerHorizontalPadding.s);
 
 **Usage**
 
+**Parameters**
+- `label`: email type cc, bcc, or to.
+- `emails`: List of emails.
+- `onAdd`: Callback when add is tapped.
+- `onRemove`: Callback when remove is tapped.
+
+**Example**
+
+```dart
+TUIEmailField(
+    emails: [],
+    showSuffix: true,
+    onAdd: () {
+        print("Hello");
+    },
+);
+```
+
 ***
 
 ### TUIEmailSubjectField
 
 **Usage**
 
+**Parameters**
+- `onTextChanged`: Callback when the text changes also returns the current string content.
+
+**Example**
+
+```dart
+TUIEmailSubjectField(
+    onTextChanged: (String text) {
+        print("text changed: ${text}");
+    },
+);
+```
 ***
 
 ### TUIFloatingActionButton
