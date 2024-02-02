@@ -74,7 +74,7 @@ class MyApp extends StatelessWidget {
 const TUIAccordion(
     title: "Is this an accordion row?",
     subtitle: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-)
+);
 
 ```
 
@@ -95,7 +95,7 @@ TUIAnchor(
     onPressed: () {
         print("Anchor tapped");
     },
-)
+);
 ```
 ***
 
@@ -161,7 +161,7 @@ TUIAttachmentUpload(
         width: TUIMediaThumbnailSize.large.width,
         fit: BoxFit.fill,
     ),
-)
+);
 ```
 
 ***
@@ -387,6 +387,18 @@ TUIChip(
 ### TUIDivider
 
 **Usage**
+
+**Parameters**
+- `type`: Type of TUIDivider it can be vertical or horizontal.
+- `color`: Color of the divider.
+- `verticalPadding`: Vertical padding of the divider.
+- `horizontalPadding`: Horizontal padding of the divider.
+
+**Example**
+
+```dart
+const TUIDivider(horizontalPadding: TUIDividerHorizontalPadding.s);
+```
 
 ***
 
