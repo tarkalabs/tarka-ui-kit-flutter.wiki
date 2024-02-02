@@ -402,12 +402,6 @@ const TUIDivider(horizontalPadding: TUIDividerHorizontalPadding.s);
 
 ***
 
-### TUIDraggableCard
-
-**Usage**
-
-***
-
 ### TUIEmailField
 
 **Usage**
