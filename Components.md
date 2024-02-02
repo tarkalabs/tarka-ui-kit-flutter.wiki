@@ -569,6 +569,29 @@ TUIMediaThumbnail(
 
 **Usage**
 
+**Parameters**
+- `item`: 
+- - `title`: Title of the menu item.
+- - `style`: Menu item style - `none`, `onlyLeft`, `onlyRight` and `both`.
+- - `state`: Menu item state - `unchecked`, `leftChecked`, `rightChecked`, and `bothChecked`.
+- `backgroundDark`: Is the dark theme used.
+- `action`: Callback when the menu item is tapped.
+- `onLeftTap`: Callback when the left icon is tapped.
+- `onRightTap`: Callback when the right icon is tapped.
+
+**Example**
+```dart
+TUIMenuItem(
+    item: TUIMenuItemProperties(
+        title: "Item",
+        style: TUIMenuItemStyle.none,
+    ),
+    action: (state) {
+        print("hello");
+    },
+);
+```
+
 ***
 
 ### TUIMobileOverlayHeader
