@@ -246,6 +246,32 @@ TUIBadge(
 
 **Usage**
 
+**Parameters**
+- `onTap`: Callback for tap.
+- `titles`: Titles of the items.
+
+**Example**
+
+```dart
+TUIBreadCrumb(
+    titles: const [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten"
+    ],
+    onTap: (index) {
+        print("The tapped index is ${index}");
+    },
+);
+```
+
 ***
 
 ### TUIButton
