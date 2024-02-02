@@ -471,6 +471,22 @@ Scaffold(
 
 **Usage**
 
+**Parameters**
+- `type`: TUIIconButtonType is used to define the type of button.
+- `size`: TUIIconButtonSize is used to define the size of button.
+- `iconData`: Icon for the Button.
+- `onPressed`: Called when the button is tapped or otherwise activated.
+- `onLongPress`: Called when the button is long-pressed.
+
+**Example**
+```dart
+TUIIconButton(
+    type: type,
+    size: size,
+    onPressed: () {},
+    iconData: Symbol.documentDownload.value
+);
+```
 ***
 
 ### TUIInputField
