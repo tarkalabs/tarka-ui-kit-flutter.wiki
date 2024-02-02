@@ -730,13 +730,33 @@ TUISnackBar(
 **Usage**
 
 **Parameters**
+- `value`: Current value of the slider.
+- `onChanged`: Callback when the value changes.
+- `onChangeStart`: Callback when the value change begins.
+- `onChangeEnd`: Callback when the value change ends.
 
+**Example**
+```dart
+TUISlider(
+    value: sliderValue,
+    onChanged: (value) {
+        updateSliderValue(value);
+    },
+    max: 1,
+    min: 0,
+);
+```
 
 ***
 
 ### TUISuccessCheckMark
 
 **Usage**
+
+**Example**
+```dart
+const TUISuccessCheckMark(),
+```
 
 ***
 
