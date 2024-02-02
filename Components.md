@@ -357,6 +357,31 @@ TUICheckBoxRow(
 
 **Usage**
 
+**Parameters**
+- `title`: Title of the chip.
+- `size`: Size of the chip.
+- `highlighted`: Is the chip highlighted.
+- `leftIcon`: Left icon for the widget.
+- `leftIconImage`: Left image for the widget.
+- `badgeValue`: String value of the badge.
+- `rightIcon`: Right icon of the widget.
+- `onRightIconTap`: Callback when the right icon is tapped.
+
+**Example**
+
+```dart
+TUIChip(
+    leftIcon: Icons.abc_outlined,
+    title: "Chip",
+    size: TUIChipSize.m,
+    rightIcon: Icons.access_alarm,
+    onRightIconTap: () {
+        print("Right Icon Tapped");
+    },
+    badgeValue: "4",
+);
+```
+
 ***
 
 ### TUIDivider
