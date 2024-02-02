@@ -538,14 +538,6 @@ Scaffold(
 **Usage**
 
 **Parameters**
-
-***
-
-### TUITag
-
-**Usage**
-
-**Parameters**
 - `value`: Value of the switch.
 - `onChanged`: Callback when the switch state is changed.
 
@@ -560,6 +552,18 @@ TUIToggleSwitch(
     },
 );
 ```
+
+***
+
+### TUITag
+
+**Usage**
+
+**Parameters**
+- `tagContrast`: TUITagContrast is used to define the contrast of the tag, text color and icon color are computed based on contrast.
+- `tagIconType`: TUITagIconType is used to define the position of the icon in the tag.
+- `tagSize`: IconSize, leftPadding, rightPadding, space between icon and text, tag height, text style, and vertical padding are computed based on tag size.
+- `tagText`: Content of the tag.
 
 **Example**
 
