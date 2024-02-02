@@ -700,12 +700,37 @@ TUIRangeSlider(
 ### TUISnackBar
 
 **Usage**
+**Parameters**
+- `type`: Type of the snack bar, possible types: `success`, `information`, `warning`, and `error`. 
+- `message`: String content of the snack bar.
+- `action`: 
+- - `label`
+- - `onActionPressed`
+- `duration`: Callback that is called when a value change begins.
+- `onVisible`: Callback when the snack bar is visible.
+
+**Example**
+```dart
+TUISnackBar(
+    context: context,
+    type: TUISnackBarType.error,
+    message: "This is an error Snackbar with action",
+    action: TUISnackBarAction(
+    label: "Retry",
+    onActionPressed: () {
+         print("Snackbar Retry onPressed");
+    }),
+);
+```
 
 ***
 
 ### TUISlider
 
 **Usage**
+
+**Parameters**
+
 
 ***
 
