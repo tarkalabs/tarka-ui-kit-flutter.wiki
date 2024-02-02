@@ -278,6 +278,28 @@ TUIBreadCrumb(
 
 **Usage**
 
+**Parameters**
+- `type`: Button type.
+- `size`: Button size.
+- `label`: Title of the button.
+- `iconData`: Icon of the button.
+- `iconPosition`: Position of the icon.
+- `height`: Height of the icon.
+- `onPressed`: Callback for button pressed.
+= `onLongPress`: Callback for long press of the button.
+
+**Example**
+
+```dart
+TUIButton(
+    type: TUIButtonType.outlined,
+    label: "Success",
+    onPressed: () {
+        print ("Button pressed");
+    },
+);
+```
+
 ***
 
 ### TUICheckBox
