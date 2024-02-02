@@ -598,6 +598,27 @@ TUIMenuItem(
 
 **Usage**
 
+**Parameters**
+- `style`:
+- - `style`: Possible values `handle`, `onlyTitle`, `left` and `right`.
+- - `title`: Title of the overlay header.
+- - `action`: Callback for the header tapped.
+- - `icon`: Right icon for the header.
+
+**Example**
+
+```dart
+TUIMobileOverlayHeader(
+    style: TUIOverlayMobileStyle(
+    style: TUIOverlayMobileStyleType.left,
+        title: "Hello",
+        action: () {
+            print("hello tapped");
+        },
+    ),
+);
+```
+
 ***
 
 ### TUINavigationRow
