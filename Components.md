@@ -571,7 +571,7 @@ TUIMediaThumbnail(
 
 ***
 
-### TUIMobileOverlayFooter
+### TUIMobileOverlayHeader
 
 **Usage**
 
