@@ -671,6 +671,30 @@ TUIRadioButton(
 
 **Usage**
 
+**Parameters**
+- `values`: Contains the range of the Slider type `RangeValues`.
+- `onChanged`: Callback when the value of the slider changes.
+- `onChangeStart`: Callback that is called when a value change begins.
+- `onChangeEnd`: Callback that is called when a value change is complete.
+- `min`: Minimum value of the slider.
+- `max`: Maximum value of the slider. 
+
+If `min` == `max` the slider is disabled.
+
+**Example**
+```dart
+TUIRangeSlider(
+    values: rangeSliderValue,
+    onChanged: (value) {
+        updateRangeSliderValue(value);
+    },
+    onChangeStart: (value) => {print("Range change Started $value")},
+    onChangeEnd: (value) => {print("Range change Ended $value")},
+    max: 1,
+    min: 0,
+);
+```
+
 ***
 
 ### TUISnackBar
