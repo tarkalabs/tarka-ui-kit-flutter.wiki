@@ -71,9 +71,9 @@ class MyApp extends StatelessWidget {
 
 ```dart
 const TUIAccordion(
-                title: "Is this an accordion row?",
-                subtitle: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-),
+    title: "Is this an accordion row?",
+    subtitle: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+)
 
 ```
 
@@ -82,12 +82,58 @@ const TUIAccordion(
 ### TUIAnchor
 
 **Usage**
+**Parameters**
+- `title`: Title of the TUIAnchor.
+- `onPressed`: The callback when the anchor is tapped.
+
+**Example**
+```dart
+TUIAnchor(
+    title: "Link Text",
+    onPressed: () {
+        print("Anchor tapped");
+    },
+)
+```
+
+**Example**
+```dart
+Scaffold(
+    bottomNavigationBar: TUIAppTopBar(
+        items: [
+          TUIAppBarItem(
+              iconData: FluentIcons.bookmark_24_regular, label: "Saved"),
+          TUIAppBarItem(
+              iconData: FluentIcons.search_24_regular, label: "Discover"),
+          TUIAppBarItem(iconData: FluentIcons.home_24_regular, label: "Home"),
+          TUIAppBarItem(
+              iconData: FluentIcons.person_24_regular, label: "Profile"),
+          TUIAppBarItem(
+              iconData: FluentIcons.settings_24_regular, label: "Settings"),
+        ],
+        currentIndex: selectedBottomNavBarItem,
+        onTap: (value) => {
+          setState(() {
+            print("On tap, item selected: $value");
+            selectedBottomNavBarItem = value;
+          })
+        },
+    ),
+    body: body: const Center(child: Text("hello")),
+);
+```
+
 
 ***
 
 ### TUIAppTopBar
 
 **Usage**
+**Parameters**
+- `items`: List of items List<TUIAppBarItem>.
+- `onTap`: Selection changed callback.
+- `currentIndex`: Currently selected index.
+- `showLabels`: Show or hide the label.
 
 ***
 
