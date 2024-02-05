@@ -105,6 +105,32 @@ TUIAttachmentUpload(
 
 ***
 
+### TUIAvatar
+
+**Usage**
+
+**Parameters**
+- `avatarSize`: Defines the size of the avatar.
+- `avatarContent`: Avatar content. This can contain either the icon, image, or text.
+- `textColor`: Text color.
+- `foregroundColor`: Foreground color.
+- `backgroundColor`: Background Color of the widget.
+- `isBadged`: Show or hide the badge.
+
+
+**Example**
+
+**Avatar with text**
+```dart
+TUIAvatar(
+    avatarSize: TUIAvatarSize.xxl,
+    avatarContent: TUIAvatarContent(
+        text: "TUI",
+        type: TUIAvatarContentType.text,
+    ),
+);
+```
+
 ### TUIDraggableCard
 
 <img width="395" alt="TUIDraggableCard" src="https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/5b6d25d3-49f7-4c83-8ba2-bdcd582b34ee">
@@ -162,32 +188,6 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-```
-
-### TUIAvatar
-
-**Usage**
-
-**Parameters**
-- `avatarSize`: Defines the size of the avatar.
-- `avatarContent`: Avatar content. This can contain either the icon, image, or text.
-- `textColor`: Text color.
-- `foregroundColor`: Foreground color.
-- `backgroundColor`: Background Color of the widget.
-- `isBadged`: Show or hide the badge.
-
-
-**Example**
-
-**Avatar with text**
-```dart
-TUIAvatar(
-    avatarSize: TUIAvatarSize.xxl,
-    avatarContent: TUIAvatarContent(
-        text: "TUI",
-        type: TUIAvatarContentType.text,
-    ),
-);
 ```
 
 **Avatar with Icon and badge**
