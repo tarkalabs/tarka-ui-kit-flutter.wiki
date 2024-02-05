@@ -227,9 +227,9 @@ TUIAvatar(
 **Parameters**
 
 - `badgeSize`: (Required) Defines the size of the badge.
-- - `xs`
-- - `s`
-- - `l`
+- - `xs` (12)
+- - `s` (16)
+- - `l` (24)
 - `content`: Text of the badge.
 - `isNumbered`: (Required) Is the badge number.
 
