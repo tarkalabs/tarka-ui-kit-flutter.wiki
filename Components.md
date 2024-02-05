@@ -110,12 +110,12 @@ TUIAttachmentUpload(
 **Usage**
 
 **Parameters**
-- `avatarSize`: Defines the size of the avatar.
-- `avatarContent`: Avatar content. This can contain either the icon, image, or text.
+- `avatarSize`: (Required) Defines the size of the avatar.
+- `avatarContent`: (Required) Avatar content. This can contain either the icon, image, or text.
 - `textColor`: Text color.
 - `foregroundColor`: Foreground color.
 - `backgroundColor`: Background Color of the widget.
-- `isBadged`: Show or hide the badge.
+- `isBadged`: (Required) Show or hide the badge.
 
 
 **Example**
