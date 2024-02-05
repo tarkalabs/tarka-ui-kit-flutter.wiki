@@ -76,6 +76,35 @@ Scaffold(
 ```
 ***
 
+### TUIAttachmentUpload
+
+**Usage**
+
+**Parameters**
+- `title`: Title of the attachment upload widget.
+- `isIconUsed`: Show or hide the icon.
+- `icon`: Icon to be used inside the widget.
+- `image`: Image to be used inside the widget.
+- `description`: Description of the widget.
+- `deleteTapped`: Callback when the delete is tapped.
+- `downloadTapped`: Callback when the download icon is tapped.
+
+**Example**
+```dart
+TUIAttachmentUpload(
+    title: "Title",
+    isIconUsed: false,
+    image: TUIImage(
+        imageUrl: "https://images.unsplash.com/photo-1579353977828-2a4eab540b9a",
+        height: TUIMediaThumbnailSize.large.height,
+        width: TUIMediaThumbnailSize.large.width,
+        fit: BoxFit.fill,
+    ),
+);
+```
+
+***
+
 ### TUIDraggableCard
 
 <img width="395" alt="TUIDraggableCard" src="https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/5b6d25d3-49f7-4c83-8ba2-bdcd582b34ee">
@@ -134,35 +163,6 @@ class MyApp extends StatelessWidget {
   }
 }
 ```
-
-### TUIAttachmentUpload
-
-**Usage**
-
-**Parameters**
-- `title`: Title of the attachment upload widget.
-- `isIconUsed`: Show or hide the icon.
-- `icon`: Icon to be used inside the widget.
-- `image`: Image to be used inside the widget.
-- `description`: Description of the widget.
-- `deleteTapped`: Callback when the delete is tapped.
-- `downloadTapped`: Callback when the download icon is tapped.
-
-**Example**
-```dart
-TUIAttachmentUpload(
-    title: "Title",
-    isIconUsed: false,
-    image: TUIImage(
-        imageUrl: "https://images.unsplash.com/photo-1579353977828-2a4eab540b9a",
-        height: TUIMediaThumbnailSize.large.height,
-        width: TUIMediaThumbnailSize.large.width,
-        fit: BoxFit.fill,
-    ),
-);
-```
-
-***
 
 ### TUIAvatar
 
