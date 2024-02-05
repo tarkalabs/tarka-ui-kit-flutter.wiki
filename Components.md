@@ -226,9 +226,12 @@ TUIAvatar(
 
 **Parameters**
 
-- `badgeSize`: Defines the size of the badge.
+- `badgeSize`: (Required) Defines the size of the badge.
+- - `xs`
+- - `s`
+- - `l`
 - `content`: Text of the badge.
-- `isNumbered`: Is the badge number.
+- `isNumbered`: (Required) Is the badge number.
 
 **Example**
 ```dart
