@@ -81,8 +81,8 @@ Scaffold(
 **Usage**
 
 **Parameters**
-- `title`: Title of the attachment upload widget.
-- `isIconUsed`: Show or hide the icon.
+- `title`: (Required) Title of the attachment upload widget.
+- `isIconUsed`: (Required) Show or hide the icon.
 - `icon`: Icon to be used inside the widget.
 - `image`: Image to be used inside the widget.
 - `description`: Description of the widget.
