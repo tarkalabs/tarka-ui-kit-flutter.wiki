@@ -582,34 +582,34 @@ TUIIconButton(
 **Usage**
 
 **Parameters**
-- `enabled`
-- `readOnly`
-- `hintText`
-- `labelText`
-- `errorText`
-- `prefixText`
-- `suffixText`
-- `textAlign`
-- `textAlignVertical`
-- `textCapitalization`
-- `textDirection`
-- `maxLines`
-- `minLines`
-- `expands`
-- `maxLength`
-- `prefixIcon`
-- `prefixIconColor`
-- `suffixIcon`
-- `suffixIconColor`
-- `obscureText`
-- `obscuringCharacter`
-- `controller`
-- `keyboardType`
-- `textInputAction`
-- `onChanged`
-- `onEditingComplete`
-- `onSubmitted`
-- `onTap`
+- `enabled`: Defaults to `true`.
+- `readOnly`: Defaults to `false`.
+- `hintText`: Defaults to `null`.
+- `labelText`: Defaults to `"label"`.
+- `errorText`: Defaults to `null`.
+- `prefixText`: Defaults to `null`.
+- `suffixText`: Defaults to `null`.
+- `textAlign`: Defaults to `TextAlign.start`.
+- `textAlignVertical`: Defaults to `TextAlignVertical.center`.
+- `textCapitalization`: Defaults to `TextCapitalization.none`.
+- `textDirection`: Defaults to `TextDirection.ltr`.
+- `maxLines`: Defaults to `1`.
+- `minLines`: Defaults to `null`.
+- `expands`: Defaults to `false`. 
+- `maxLength`: Defaults to `null`. 
+- `prefixIcon`: Defaults to `null`.
+- `prefixIconColor`: Defaults to `Color(0xff1A1B1F)`. 
+- `suffixIcon` Defaults to `null`.
+- `suffixIconColor`: Defaults to `Color(0xff1A1B1F)`.
+- `obscureText`: Defaults to `false`.
+- `obscuringCharacter`: Defaults to `"*"`.
+- `controller`: `TextEditingController` defaults to `null`.
+- `keyboardType`: Defaults to `null`. 
+- `textInputAction`: Defaults to `null`.
+- `onChanged`: Callback for the text change event with the current string.
+- `onEditingComplete`: Callback when the editing is completed.
+- `onSubmitted`: Callback when the submit button is pressed.
+- `onTap`: Callback when the widget is tapped.
 
 **Example**
 
