@@ -790,8 +790,8 @@ TUIRadioButton(
 **Usage**
 
 **Parameters**
-- `min`: (Required) Minimum value of the slider.
 - `max`: (Required) Maximum value of the slider. 
+- `min`: (Required) Minimum value of the slider.
 - `values`: (Required) Contains the range of the Slider type `RangeValues`.
 - `onChanged`: Callback when the value of the slider changes.
 - `onChangeEnd`: Callback that is called when a value change is complete.
@@ -850,7 +850,9 @@ TUISnackBar(
 **Usage**
 
 **Parameters**
-- `value`: Current value of the slider.
+- `max`: (Required) Maximum value of the slider. 
+- `min`: (Required) Minimum value of the slider.
+- `value`: (Required) Current value of the slider.
 - `onChanged`: Callback when the value changes.
 - `onChangeStart`: Callback when the value change begins.
 - `onChangeEnd`: Callback when the value change ends.
@@ -887,7 +889,7 @@ const TUISuccessCheckMark(),
 **Usage**
 
 **Parameters**
-- `value`: Value of the switch.
+- `value`: (Required) Value of the switch.
 - `onChanged`: Callback when the switch state is changed.
 
 **Example**
@@ -911,10 +913,15 @@ TUISwitch(
 **Usage**
 
 **Parameters**
-- `tagContrast`: TUITagContrast is used to define the contrast of the tag, text color and icon color are computed based on contrast.
-- `tagIconType`: TUITagIconType is used to define the position of the icon in the tag.
-- `tagSize`: IconSize, leftPadding, rightPadding, space between icon and text, tag height, text style, and vertical padding are computed based on tag size.
-- `tagText`: Content of the tag.
+- `tagIconType`: (Required) TUITagIconType is used to define the position of the icon in the tag.
+- - `none`
+- - `left`
+- - `right`
+- `tagSize`: (Required) IconSize, leftPadding, rightPadding, space between icon and text, tag height, text style, and vertical padding are computed based on tag size.
+- `tagText`: (Required) Content of the tag.
+- `tagContrast`: The text color and icon color are computed based on contrast, default value is `TUITagContrast.low`.
+- - `low`
+- - `high`
 
 **Example**
 
