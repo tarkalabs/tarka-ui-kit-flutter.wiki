@@ -1,6 +1,6 @@
 ### TUIAccordion
 
-<img width="395" alt="TUIDraggableCard" src="https://drive.google.com/uc?export=view&id=1rJlyqF1_pTFpJ0B9qbUwVReCWOmixKVQ">
+<img width="320" alt="TUIDraggableCard" src="https://drive.google.com/uc?export=view&id=1rJlyqF1_pTFpJ0B9qbUwVReCWOmixKVQ">
 
 **Usage**
 
