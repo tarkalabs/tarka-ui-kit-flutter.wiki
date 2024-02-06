@@ -1,5 +1,7 @@
 ### TUIAccordion
 
+<img width="395" alt="TUIAccordion" src="https://drive.google.com/drive/folders/1lgaS6t9cIVAxtBzA8ngyygCrpOqdFj-o">
+
 **Usage**
 
 **Parameters**
