@@ -49,10 +49,10 @@ TUIAnchor(
 **Usage**
 
 **Parameters**
-- `items`: (Required) List of items List<TUIAppBarItem>.
-- `onTap`: Selection changed callback.
 - `currentIndex`: (Required) Currently selected index.
+- `items`: (Required) List of items List<TUIAppBarItem>.
 - `showLabels`: (Required) Show or hide the label.
+- `onTap`: Selection changed callback.
 
 **Example**
 ```dart
@@ -89,13 +89,13 @@ Scaffold(
 **Usage**
 
 **Parameters**
-- `title`: (Required) Title of the attachment upload widget.
 - `isIconUsed`: (Required) Show or hide the icon.
+- `title`: (Required) Title of the attachment upload widget.
+- `deleteTapped`: Callback when the delete is tapped.
+- `description`: Description of the widget.
+- `downloadTapped`: Callback when the download icon is tapped.
 - `icon`: Icon to be used inside the widget.
 - `image`: Image to be used inside the widget.
-- `description`: Description of the widget.
-- `deleteTapped`: Callback when the delete is tapped.
-- `downloadTapped`: Callback when the download icon is tapped.
 
 **Example**
 ```dart
@@ -120,13 +120,12 @@ TUIAttachmentUpload(
 **Usage**
 
 **Parameters**
-- `avatarSize`: (Required) Defines the size of the avatar.
 - `avatarContent`: (Required) Avatar content. This can contain either the icon, image, or text.
-- `textColor`: Text color.
-- `foregroundColor`: Foreground color.
+- `avatarSize`: (Required) Defines the size of the avatar.
 - `backgroundColor`: Background Color of the widget.
+- `foregroundColor`: Foreground color.
 - `isBadged`: (Required) Show or hide the badge.
-
+- `textColor`: Text color of the Avatar text, default value is `Color(0xffFFF5FF)`.
 
 **Example**
 
@@ -178,11 +177,11 @@ TUIAvatar(
 **Parameters**
 
 - `badgeSize`: (Required) Defines the size of the badge.
-- - `xs` (12)
-- - `s` (16)
-- - `l` (24)
-- `content`: Text of the badge.
+- - `xs` 
+- - `s` 
+- - `l`
 - `isNumbered`: (Required) Is the badge number.
+- `content`: Text of the badge.
 
 **Example**
 ```dart
@@ -202,8 +201,8 @@ TUIBadge(
 **Usage**
 
 **Parameters**
-- `onTap`: Callback for tap.
-- `titles`: Titles of the items.
+- `onTap`: (Required) Callback for tap.
+- `titles`: (Required) Titles of the items.
 
 **Example**
 
@@ -236,14 +235,25 @@ TUIBreadCrumb(
 **Usage**
 
 **Parameters**
-- `type`: Button type.
-- `size`: Button size.
-- `label`: Title of the button.
-- `iconData`: Icon of the button.
-- `iconPosition`: Position of the icon.
+- `type`: (Required) Button type, possible values are
+- - `primary`
+- - `secondary`
+- - `outlined`
+- - `ghost`
+- - `danger`
+- `onPressed`: (Required) Callback for button pressed.
 - `height`: Height of the icon.
-- `onPressed`: Callback for button pressed.
-= `onLongPress`: Callback for long press of the button.
+- `iconData`: Icon of the button.
+- `iconPosition`: Position of the icon, possible values are:
+- - `left`
+- - `right`
+- `label`: Title of the button.
+- `onLongPress`: Callback for long press of the button.
+- `size`: Button size.
+- - `xs`
+- - `s`
+- - `m`
+- - `l`
 
 **Example**
 
@@ -266,9 +276,12 @@ TUIButton(
 **Usage**
 
 **Parameters**
-- `enableMixedState`: Enable mixed state.
-- `state`: Checkbox state.
+- `enableMixedState`: Enable mixed state, default is `false`.
 - `onChanged`: Callback for checkbox selection state.
+- `state`: Checkbox state, default is `unchecked`.
+- - `unchecked`
+- - `mixed`
+- - `checked`
 
 **Example**
 
@@ -290,12 +303,12 @@ TUICheckBox(
 **Usage**
 
 **Parameters**
-- `title`: Title of the widget.
-- `description`: Description of the widget.
+- `title`: (Required) Title of the widget.
 - `backgroundDark`: To show dark background, uses themes background color.
+- `description`: Description of the widget.
 - `enableMixedState`: Enables the mixed state.
-- `state`: State of the widget.
 - `onChanged`: Callback when checkbox selection is changed.
+- `state`: State of the widget.
 
 **Example**
 
@@ -311,7 +324,6 @@ TUICheckBoxRow(
 );
 ```
 
-
 ***
 
 ### TUIChip
@@ -321,14 +333,16 @@ TUICheckBoxRow(
 **Usage**
 
 **Parameters**
-- `title`: Title of the chip.
-- `size`: Size of the chip.
+- `title`: (Required) Title of the chip.
+- `size`: Size of the chip, default size is `m`.
+- - `m`
+- - `l`
+- `badgeValue`: String value of the badge.
 - `highlighted`: Is the chip highlighted.
 - `leftIcon`: Left icon for the widget.
 - `leftIconImage`: Left image for the widget.
-- `badgeValue`: String value of the badge.
-- `rightIcon`: Right icon of the widget.
 - `onRightIconTap`: Callback when the right icon is tapped.
+- `rightIcon`: Right icon of the widget.
 
 **Example**
 
@@ -354,10 +368,19 @@ TUIChip(
 **Usage**
 
 **Parameters**
-- `type`: Type of TUIDivider it can be vertical or horizontal.
+- `type`: Type of TUIDivider, default is horizontal.
+- - `horizontal`
+- - `vertical`
 - `color`: Color of the divider.
+- `horizontalPadding`: Horizontal padding of the divider, default value is `none.
+- - `none`
+- - `s`
+- - `m`
+- - `l`
+- - `xl`
 - `verticalPadding`: Vertical padding of the divider.
-- `horizontalPadding`: Horizontal padding of the divider.
+- - `none`
+- - `s`
 
 **Example**
 
