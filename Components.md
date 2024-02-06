@@ -1,6 +1,6 @@
 ### TUIAccordion
 
-<img width="395" alt="TUIAccordion" src="https://drive.google.com/file/d/1rJlyqF1_pTFpJ0B9qbUwVReCWOmixKVQ/view?usp=sharing">
+![image](https://drive.google.com/uc?export=view&id=1rJlyqF1_pTFpJ0B9qbUwVReCWOmixKVQ)
 
 **Usage**
 
