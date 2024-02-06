@@ -6,8 +6,8 @@
 
 **Parameters**
 
-- `title`: (Required) Title of the Accordion.
 - `subtitle`: (Required) The text which is displayed in the expanded state.
+- `title`: (Required) Title of the Accordion.
 
 **Example**
 
@@ -121,7 +121,21 @@ TUIAttachmentUpload(
 
 **Parameters**
 - `avatarContent`: (Required) Avatar content. This can contain either the icon, image, or text.
+- - `type` (Required)
+- - - `image`
+- - - `icon`
+- - - `text`
+- - `icon`
+- - `image`
+- - `text`
 - `avatarSize`: (Required) Defines the size of the avatar.
+- - `xxs`
+- - `xs`
+- - `s`
+- - `m`
+- - `l`
+- - `xl`
+- - `xxl`
 - `backgroundColor`: Background Color of the widget.
 - `foregroundColor`: Foreground color.
 - `isBadged`: (Required) Show or hide the badge.
