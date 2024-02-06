@@ -1,11 +1,6 @@
 ### TUIAccordion
 
-
-<p align="center"> 
-<img src="https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/115f19ad-b8b6-4159-97f5-17eb51dc408d" width="100%" maxHeight="91">
-</p>
-
-![TUIAnchor](https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/115f19ad-b8b6-4159-97f5-17eb51dc408d)
+<img src="https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/115f19ad-b8b6-4159-97f5-17eb51dc408d">
 
 **Usage**
 
@@ -49,7 +44,7 @@ TUIAnchor(
 
 ### TUIAppTopBar
 
-<img width="320" alt="TUIAppTopBar" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/2cfe6d84-08a0-445d-8a66-fcb24836bc61">
+<img src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/2cfe6d84-08a0-445d-8a66-fcb24836bc61">
 
 **Usage**
 
