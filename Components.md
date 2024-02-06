@@ -549,17 +549,26 @@ Scaffold(
 **Usage**
 
 **Parameters**
-- `type`: TUIIconButtonType is used to define the type of button.
-- `size`: TUIIconButtonSize is used to define the size of button.
-- `iconData`: Icon for the Button.
-- `onPressed`: Called when the button is tapped or otherwise activated.
+- `iconData`: (Required) Icon for the Button.
+- `size`: (Required) `TUIIconButtonSize` is used to define the size of button.
+- - `px20`
+- - `px24`
+- - `px32`
+- - `px40`
+- - `px48`
+- `type`: (Required) `TUIIconButtonType` is used to define the type of button.
+- - `primary`
+- - `secondary`
+- - `outlined`
+- - `ghost`
 - `onLongPress`: Called when the button is long-pressed.
+- `onPressed`: Called when the button is tapped or otherwise activated.
 
 **Example**
 ```dart
 TUIIconButton(
-    type: type,
-    size: size,
+    type: TUIIconButtonType.primary,
+    size: TUIIconButtonSize.px20,
     onPressed: () {},
     iconData: Symbol.documentDownload.value
 );
