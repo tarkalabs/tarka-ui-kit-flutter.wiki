@@ -23,7 +23,7 @@ const TUIAccordion(
 
 ### TUIAnchor
 
-<img width="320" alt="TUIDraggableCard" src="https://drive.google.com/uc?export=view&id=1Jjk2lmT0lHq-UdeFFvdOn8NEQ2tAT4m6">
+<img width="320" alt="TUIDraggableCard" src="https://drive.google.com/uc?export=view&id=1568bWLte189SMDW0c-ihXEsfkNXocNpv">
 
 **Usage**
 
