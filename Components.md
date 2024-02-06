@@ -1,7 +1,7 @@
 ### TUIAccordion
 
 
-<image width= 320 src="https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/115f19ad-b8b6-4159-97f5-17eb51dc408d">
+<image width= 400 src="https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/115f19ad-b8b6-4159-97f5-17eb51dc408d">
 
 **Usage**
 
