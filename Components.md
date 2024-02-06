@@ -1,6 +1,6 @@
 ### TUIAccordion
 
-<p align="center"> 
+<p align="justify"> 
 <img src='https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/115f19ad-b8b6-4159-97f5-17eb51dc408d' width='100%'>
 </p>
 
