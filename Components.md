@@ -136,9 +136,9 @@ TUIAttachmentUpload(
 - - `l`
 - - `xl`
 - - `xxl`
-- `backgroundColor`: Background Color of the widget.
-- `foregroundColor`: Foreground color.
 - `isBadged`: (Required) Show or hide the badge.
+- `backgroundColor`: Background Color of the widget, default value is `Color(0xff924F92)`.
+- `foregroundColor`: Foreground color, default value is `Color(0xffFFFFFF)`.
 - `textColor`: Text color of the Avatar text, default value is `Color(0xffFFF5FF)`.
 
 **Example**
@@ -323,6 +323,9 @@ TUICheckBox(
 - `enableMixedState`: Enables the mixed state.
 - `onChanged`: Callback when checkbox selection is changed.
 - `state`: State of the widget.
+- - `unchecked`
+- - `mixed`
+- - `checked`
 
 **Example**
 
@@ -472,8 +475,8 @@ class MyApp extends StatelessWidget {
 **Usage**
 
 **Parameters**
+- `emails`: (Required) List of emails.
 - `label`: email type cc, bcc, or to.
-- `emails`: List of emails.
 - `onAdd`: Callback when add is tapped.
 - `onRemove`: Callback when remove is tapped.
 
@@ -498,7 +501,7 @@ TUIEmailField(
 **Usage**
 
 **Parameters**
-- `onTextChanged`: Callback when the text changes also returns the current string content.
+- `onTextChanged`: (Required) Callback for the text changes with the current string content.
 
 **Example**
 
@@ -518,8 +521,11 @@ TUIEmailSubjectField(
 **Usage**
 
 **Parameters**
-- `size`: Size of the Floating action button.
-- `iconData`: Icon for the floating action button.
+- `iconData`: (Required) Icon for the floating action button.
+- `size`: (Required) Size of the Floating action button.
+- - `large`
+- - `regular`
+- - `small`
 - `onPressed`: Callback when the floating action button is tapped.
 
 **Example**
