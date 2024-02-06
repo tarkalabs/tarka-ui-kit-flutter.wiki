@@ -630,11 +630,17 @@ const TUIInputField(
 **Usage**
 
 **Parameters**
-- `onPressed`: Callback when the thumbnail is tapped.
-- `isSelectable`: Is the media thumbnail selectable.
-- `size`: Size of the media thumbnail. It can be large or regular.
-- `mediaType`: Media type photo, video, document, audio.
+- `mediaType`: (Required) Media type photo, video, document, audio.
+- - `photo`
+- - `video`
+- - `document`
+- - `audio`
+- `size`: (Required) Size of the media thumbnail. It can be large or regular.
+- - `large`
+- - `regular`
 - `customThumbnailImage`: Image for the thumbnail.
+- `isSelectable`: Is the media thumbnail selectable, default is `true`.
+- `onPressed`: Callback when the thumbnail is tapped.
 
 **Example**
 ```dart
@@ -662,11 +668,19 @@ TUIMediaThumbnail(
 **Usage**
 
 **Parameters**
-- `item`: 
-- - `title`: Title of the menu item.
-- - `style`: Menu item style - `none`, `onlyLeft`, `onlyRight` and `both`.
-- - `state`: Menu item state - `unchecked`, `leftChecked`, `rightChecked`, and `bothChecked`.
-- `backgroundDark`: Is the dark theme used.
+- `item`: (Required)
+- - `title`: (Required) Title of the menu item.
+- - `style`: (Required) Menu item style - `none`, `onlyLeft`, `onlyRight` and `both`.
+- - - `none`
+- - - `onlyLeft`
+- - - `onlyRight`
+- - - `both`
+- - `state`: Default is `unchecked`.
+- - - `unchecked`
+- - - `leftChecked`
+- - - `rightChecked`
+- - - `bothChecked`
+- `backgroundDark`: Is the dark theme used, default value is `false`.
 - `action`: Callback when the menu item is tapped.
 - `onLeftTap`: Callback when the left icon is tapped.
 - `onRightTap`: Callback when the right icon is tapped.
