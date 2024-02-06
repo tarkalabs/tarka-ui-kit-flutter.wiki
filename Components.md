@@ -1,8 +1,6 @@
 ### TUIAccordion
 
-<p align="center">
 <img width="320" alt="TUIDraggableCard" src="https://drive.google.com/uc?export=view&id=1rJlyqF1_pTFpJ0B9qbUwVReCWOmixKVQ">
-</p>
 
 **Usage**
 
@@ -24,6 +22,8 @@ const TUIAccordion(
 ***
 
 ### TUIAnchor
+
+<img width="320" alt="TUIDraggableCard" src="https://drive.google.com/uc?export=view&id=1Jjk2lmT0lHq-UdeFFvdOn8NEQ2tAT4m6">
 
 **Usage**
 
