@@ -707,8 +707,12 @@ TUIMenuItem(
 **Usage**
 
 **Parameters**
-- `style`:
-- - `style`: Possible values `handle`, `onlyTitle`, `left` and `right`.
+- `style` (Required):
+- - `style`: (Required)
+- - - `handle`
+- - - `onlyTitle`
+- - - `left`
+- - - `right`
 - - `title`: Title of the overlay header.
 - - `action`: Callback for the header tapped.
 - - `icon`: Right icon for the header.
@@ -736,9 +740,9 @@ TUIMobileOverlayHeader(
 **Usage**
 
 **Parameters**
-- `title`: Title of the widget.
-- `icon`: Left Icon for the widget.
+- `title`: (Required) Title of the widget.
 - `accessoryView`: Right side widget.
+- `icon`: Left Icon for the widget.
 
 **Example**
 ```dart
@@ -766,7 +770,7 @@ TUINavigationRow(
 **Usage**
 **Parameters**
 - `onPressed`: Callback when the radio button is pressed.
-- `isSelected`: Defines if the Radio Button is selected programatically or not.
+- `isSelected`: Defines if the Radio Button is selected programatically or not, defaults to `false`.
 
 **Example**
 ```dart
@@ -786,14 +790,12 @@ TUIRadioButton(
 **Usage**
 
 **Parameters**
-- `values`: Contains the range of the Slider type `RangeValues`.
+- `min`: (Required) Minimum value of the slider.
+- `max`: (Required) Maximum value of the slider. 
+- `values`: (Required) Contains the range of the Slider type `RangeValues`.
 - `onChanged`: Callback when the value of the slider changes.
-- `onChangeStart`: Callback that is called when a value change begins.
 - `onChangeEnd`: Callback that is called when a value change is complete.
-- `min`: Minimum value of the slider.
-- `max`: Maximum value of the slider. 
-
-If `min` == `max` the slider is disabled.
+- `onChangeStart`: Callback that is called when a value change begins.
 
 **Example**
 ```dart
