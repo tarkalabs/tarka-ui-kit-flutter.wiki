@@ -43,6 +43,7 @@ TUIAnchor(
 ***
 
 ### TUIAppTopBar
+TUIAppTopBar is a view that acts as a navigation bar for a screen. The view can be customized with title, left and right bar button items and with search
 
 <img src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/2cfe6d84-08a0-445d-8a66-fcb24836bc61">
 
@@ -83,6 +84,7 @@ Scaffold(
 ***
 
 ### TUIAttachmentUpload
+Represent file and document attachments with TUIAttachmentUpload. Supports title, image preview and actions to download and delete attachments.
 
 <img width="320" alt="TUIAttachmentUpload" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/7d56f974-8b98-4164-9a81-f959b4553d6c">
 
@@ -114,6 +116,7 @@ TUIAttachmentUpload(
 ***
 
 ### TUIAvatar
+Displays user avatar pics or initials.
 
 <img width="320" alt="TUIAvatar" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/e7af0edf-77cc-4314-90df-587ae6055bbe">
 
@@ -184,6 +187,10 @@ TUIAvatar(
 ***
 
 ### TUIBadge
+A view that displays a badge with an optional count. The badge is a pill shape with a background color of error and a text color of onError. The count is displayed in the center of the badge and is optional.
+
+Can be used standalone, or as a view modifier to apply a badge on any view.
+
 <img width="320" alt="TUIBadge" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/7a7bf7d5-dfcd-4e2f-9b1e-e530748beebd">
 
 **Usage**
@@ -243,6 +250,7 @@ TUIBreadCrumb(
 ***
 
 ### TUIButton
+Buttons with a variety of styles and sizes.
 
 <img width="320" alt="TUIButton" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/924a13b6-797c-4109-87bd-3ea9d2cd4569">
 
@@ -284,7 +292,6 @@ TUIButton(
 ***
 
 ### TUICheckBox
-
 <img width="320" alt="TUICheckBox" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/736e1ad3-2932-4145-9187-fd9d18c7ce03">
 
 **Usage**
@@ -311,6 +318,7 @@ TUICheckBox(
 ***
 
 ### TUICheckBoxRow
+Component that displays a title and optional description, with a checkbox. Useful for displaying in lists with selectable items.
 
 ![TUICheckboxRow](https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/67e68c62-448e-4043-82b2-cc1fe8a07942)
 
@@ -344,6 +352,7 @@ TUICheckBoxRow(
 ***
 
 ### TUIChip
+Small button-like component, useful for displaying contextual information.
 
 <img width="320" alt="TUIChip" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/11cf45c1-41f4-4877-9ace-9027eb211820">
 
@@ -379,6 +388,7 @@ TUIChip(
 ***
 
 ### TUIDivider
+Display a divider in either horizontal or vertical orientation, with specified padding.
 
 <img width="320" alt="TUIDivider" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/0ec91999-fa0a-49ac-b82e-47e28ee2eaf7">
 
@@ -408,6 +418,7 @@ const TUIDivider(horizontalPadding: TUIDividerHorizontalPadding.s);
 ***
 
 ### TUIDraggableCard
+Component with a built-in drag handle, that can be used to contain components meant to be dragged, such as for re-ordering.
 
 <img width="395" alt="TUIDraggableCard" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/eb67b718-7faa-48f9-91fe-9e22b7daadc0">
 
@@ -469,6 +480,7 @@ class MyApp extends StatelessWidget {
 ***
 
 ### TUIEmailField
+Displays email addresses for use in email form to/cc fields.
 
 <img width="320" alt="TUIEmailField" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/ac63255c-882a-49bd-ae91-17cdafb040a6">
 
@@ -495,6 +507,7 @@ TUIEmailField(
 ***
 
 ### TUIEmailSubjectField
+Useful for entering email subject lines.
 
 <img width="320" alt="TUIEmailSubjectField" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/287cefb3-9153-4e06-b1c4-2785d355cf4e">
 
@@ -515,6 +528,7 @@ TUIEmailSubjectField(
 ***
 
 ### TUIFloatingActionButton
+Floating action button with customisable sizes, colors and icons.
 
 <img alt="TUIFloatingActionButton" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/d51cc4cd-c84e-46f3-9d3a-7ffde770f49a">
 
@@ -543,6 +557,7 @@ Scaffold(
 ***
 
 ### TUIIconButton
+Buttons containing only icons, to be used in toolbars and other places where space is a premium.
 
 <img width="320" alt="TUIIconButton" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/2d46595a-0686-4526-9efc-2456edda24fc">
 
@@ -576,6 +591,7 @@ TUIIconButton(
 ***
 
 ### TUIInputField
+Component for text input, with a title and multiple configuration options - including trailing action buttons, focus highlighting, error or other helper text, and more.
 
 <img width="320" alt="TUIInputField" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/b455d35a-581b-4f84-b82c-331c9f8bd31d">
 
@@ -662,6 +678,7 @@ TUIMediaThumbnail(
 ***
 
 ### TUIMenuItem
+Use TUIMenuItem for individual menu options in a `TUIMobileOverlayMenu`.
 
 <img width="320" alt="TUIMenuItem" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/82f53512-c4f6-45de-b5a5-5d1bf2860896">
 
@@ -701,6 +718,7 @@ TUIMenuItem(
 ***
 
 ### TUIMobileOverlayHeader
+Use TUIMobileOverlayFooter to display the title at the top of an overlay.
 
 <img width="320" alt="TUIMobileOverlayHeader" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/abd31019-809f-423b-8197-aaf9c557cf05">
 
@@ -734,6 +752,7 @@ TUIMobileOverlayHeader(
 ***
 
 ### TUINavigationRow
+Depicts items that navigate to other screens when tapped.
 
 <img width="320" alt="TUINavigationRow" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/88a78f68-716d-48e1-8b93-1240f8ef915a">
 
@@ -764,6 +783,7 @@ TUINavigationRow(
 ***
 
 ### TUIRadioButton
+When presenting the user with multiple choices requiring a single selection, TUIRadioRow can be used.
 
 <img width="320" alt="TUIRadioButton" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/b6180263-95db-455c-9665-b94790c00397">
 
@@ -814,6 +834,7 @@ TUIRangeSlider(
 ***
 
 ### TUISnackBar
+A view that displays a message for a brief period of time and then disappears automatically. Use a snackbar to display a brief message at the bottom of the screen. Snackbars appear above all other elements on screen and only one can be displayed at a time.
 
 <img width="320" alt="TUISnackBar" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/75c82d85-f1ae-40d7-8c4f-accf22ce5135">
 
@@ -884,7 +905,8 @@ const TUISuccessCheckMark(),
 
 ***
 
-### TUISwitch
+### TUIToggleSwitch
+Customised switch control matching the Tarka UI Kit theme, with enabled and disabled styles
 
 <img with="320" tag="TUISwitch" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/66220299-cba4-4f7d-aa3e-1898b9d10baf" />
 
@@ -909,6 +931,7 @@ TUISwitch(
 ***
 
 ### TUITag
+Useful for showing contextual information that is read-only.
 
 <img width="320" alt="TUITag" src="https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/c92e2f3f-3f38-4647-b412-a1eefdb5ed37">
 
