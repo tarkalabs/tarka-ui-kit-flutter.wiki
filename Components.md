@@ -905,6 +905,39 @@ const TUISuccessCheckMark(),
 
 ***
 
+### TUIToggleRow
+
+![Divider](https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/d1b85213-1ac9-4c63-b4c3-a98992596139)
+
+**Usage**
+
+**Parameters**
+- `title` - (Required) Title text
+- `description` - Long Text as description
+- `icon` - Icon to show on left, if nothing passed it be treated as hidden
+- `value` - Value of switch
+- `onChanged` - Callback when switch selection changed.
+- `backgroundDark` - To show dark background, uses themes background color.
+
+**Example**
+```dart
+TUIToggleRow(
+  title: "Title",
+  description:
+      "Descrption for this menu item that goes upto two lines",
+  value: false,
+  icon: const Icon(FluentIcons.guest_24_filled),
+  backgroundDark: true,
+  onChanged: (value) {
+    setState(() {
+      _enable = value;
+    });
+  },
+);
+```
+
+***
+
 ### TUIToggleSwitch
 Customised switch control matching the Tarka UI Kit theme, with enabled and disabled styles
 
