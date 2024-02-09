@@ -833,6 +833,45 @@ TUIRangeSlider(
 
 ***
 
+### TUISelectionCard
+
+![TUISelectionCard](https://github.com/tarkalabs/tarka-ui-kit-flutter/assets/17860233/601e92a2-9cd2-4296-8678-9ab728899bd5)
+
+**Usage**
+
+**Parameters**
+- `isSelected` - Default: false, Sets background color to selected. Uses theme color `surface` if `isHovered` false and `primaryAltHover` if `isHovered` is true.
+- `isHovered` - Default: false, Sets background color to hovered. Uses theme color `surfaceHover` if `isSelected` false and `primaryAltHover` if `isSelected` is true.
+- `showChevron` - To hide or show chevron on right.
+- `icon` - Custom icon for card.
+- `badgeCount` - Count to show on badge. If nothing passed it will hidden.
+- `badgeColor` - Background Color of show on badge.
+- `action` - Custom action or function on tap.
+- `style` - (Required). `TUISelectionCardStyle`
+- - `title` - (Required). Title to display.
+- - `description` - List of strings to be displayed as description.
+- - `footer` - String to display in footer.
+
+**Example**
+```dart
+TUISelectionCard(
+  style: TUISelectionCardStyle(
+    title: "Label",
+    description: ["Description", "Description"],
+    footer: "Label",
+  ),
+  icon: FluentIcons.guest_24_regular,
+  badgeColor: Colors.green,
+  badgeCount: 4,
+  action: () {
+    print("hello");
+  },
+);
+```
+
+
+***
+
 ### TUISnackBar
 A view that displays a message for a brief period of time and then disappears automatically. Use a snackbar to display a brief message at the bottom of the screen. Snackbars appear above all other elements on screen and only one can be displayed at a time.
 
